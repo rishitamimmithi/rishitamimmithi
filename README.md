@@ -1,4 +1,12 @@
-````markdown
+:::writing{variant="document" id="81472"}
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4F46E5,50:7C3AED,100:A855F7&text=Rishita%20Mimmithi&fontColor=ffffff&fontSize=50&fontAlignY=40&animation=fadeIn" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=1000&lines=AI+Engineer;Software+Engineer;Computer+Vision+Researcher;Full-Stack+Developer;Building+Intelligent+Systems+at+Scale" />
+</p>
+:::
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4F46E5,50:7C3AED,100:A855F7&text=Rishita%20Mimmithi&fontColor=ffffff&fontSize=50&fontAlignY=40&animation=fadeIn" />
 </p>
@@ -276,3 +284,12 @@ Building intelligent systems that create measurable real-world impact.
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:4F46E5,50:7C3AED,100:A855F7"/>
 </p>
 ````
+:::writing{variant="document" id="81473"}
+<p align="center">
+Building intelligent systems that create measurable real-world impact.
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:4F46E5,50:7C3AED,100:A855F7"/>
+</p>
+:::
